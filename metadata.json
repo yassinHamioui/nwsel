@@ -1,0 +1,6 @@
+{
+  "name": "نوصل - اللوجستيات والتوصيل الذكي",
+  "description": "الموقع الرسمي لشركة نوصل، المنصة الذكية للخدمات اللوجستية والتوصيل السريع في سلطنة عُمان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
